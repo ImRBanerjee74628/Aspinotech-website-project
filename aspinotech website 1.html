@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aspinotech Infosolutions | Empowering Innovation</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="Aspinotech website 2.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-slate-950/85 backdrop-blur-md border-b border-violet-500/20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="#home" class="text-2xl font-extrabold tracking-tight text-white">
+      ASPINO<span class="text-cyan-400">TECH</span>
+    </a>
+
+    <!-- Desktop Hover Menu -->
+    <ul class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-200">
+      
+      <!-- 1. Home Dropdown -->
+      <li class="dropdown relative py-2">
+        <a href="#home" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+          Home <i class="fa-solid fa-chevron-down text-[10px]"></i>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#clients">Client</a></li>
+          <li><a href="#testimonials">Testimonial</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+      </li>
+
+      <!-- 2. Service Dropdown (with Nested Sub-menu) -->
+      <li class="dropdown relative py-2">
+        <a href="#services" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+          Service <i class="fa-solid fa-chevron-down text-[10px]"></i>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="#lab-dev">Lab Development</a></li>
+          <li><a href="#training">Training</a></li>
+
+          <!-- Nested Hover Menu: Solution Development -->
+          <li class="sub-dropdown relative">
+            <a href="#solution-dev" class="flex justify-between items-center">
+              Solution Development <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            </a>
+            <ul class="sub-menu">
+              <li><a href="#iot">IoT</a></li>
+              <li><a href="#ai">AI</a></li>
+              <li><a href="#cyber">Cyber</a></li>
+              <li><a href="#3d-print">3D Print</a></li>
+              <li><a href="#web">Web</a></li>
+              <li><a href="#app">App</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#consultancy">Consultancy</a></li>
+          <li><a href="#digital-marketing">Digital Marketing</a></li>
+          <li><a href="#conference">Conference</a></li>
+          <li><a href="#journal">Journal</a></li>
+        </ul>
+      </li>
+
+      <!-- 3. Resource Dropdown -->
+      <li class="dropdown relative py-2">
+        <a href="#resources" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+          Resource <i class="fa-solid fa-chevron-down text-[10px]"></i>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="#events">Events</a></li>
+          <li><a href="#news-mou">News &amp; MoU</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#use-case">Use Case</a></li>
+        </ul>
+      </li>
+
+      <!-- 4. Contact Us -->
+      <li class="py-2">
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact Us</a>
+      </li>
+    </ul>
+
+    <a href="#contact" class="hidden md:inline-block px-5 py-2.5 text-sm font-semibold bg-cyan-500 hover:bg-cyan-400 text-slate-950 rounded-full transition">
+      Get in Touch
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden text-2xl text-slate-200 focus:outline-none">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-violet-500/20 px-6 py-4 space-y-3 text-sm max-h-[80vh] overflow-y-auto">
+    <a href="#home" class="block font-semibold text-cyan-400">Home</a>
+    <div class="pl-4 space-y-1.5 text-slate-300">
+      <a href="#about" class="block hover:text-white">About Us</a>
+      <a href="#clients" class="block hover:text-white">Client</a>
+      <a href="#testimonials" class="block hover:text-white">Testimonial</a>
+      <a href="#team" class="block hover:text-white">Team</a>
+    </div>
+
+    <a href="#services" class="block font-semibold text-cyan-400 pt-2">Service</a>
+    <div class="pl-4 space-y-1.5 text-slate-300">
+      <a href="#lab-dev" class="block hover:text-white">Lab Development</a>
+      <a href="#training" class="block hover:text-white">Training</a>
+      <span class="block text-pink-400 font-medium">Solution Development</span>
+      <div class="pl-4 space-y-1 text-slate-400 text-xs">
+        <a href="#iot" class="block hover:text-white">IoT</a>
+        <a href="#ai" class="block hover:text-white">AI</a>
+        <a href="#cyber" class="block hover:text-white">Cyber</a>
+        <a href="#3d-print" class="block hover:text-white">3D Print</a>
+        <a href="#web" class="block hover:text-white">Web</a>
+        <a href="#app" class="block hover:text-white">App</a>
+      </div>
+      <a href="#consultancy" class="block hover:text-white">Consultancy</a>
+      <a href="#digital-marketing" class="block hover:text-white">Digital Marketing</a>
+      <a href="#conference" class="block hover:text-white">Conference</a>
+      <a href="#journal" class="block hover:text-white">Journal</a>
+    </div>
+
+    <a href="#resources" class="block font-semibold text-cyan-400 pt-2">Resource</a>
+    <div class="pl-4 space-y-1.5 text-slate-300">
+      <a href="#events" class="block hover:text-white">Events</a>
+      <a href="#news-mou" class="block hover:text-white">News &amp; MoU</a>
+      <a href="#blog" class="block hover:text-white">Blog</a>
+      <a href="#use-case" class="block hover:text-white">Use Case</a>
+    </div>
+
+    <a href="#contact" class="block font-semibold text-cyan-400 pt-2">Contact Us</a>
+  </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+    <div class="hero-glow"></div>
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+      <span class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest uppercase bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 rounded-full">
+        Empowering Innovation Across India
+      </span>
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+        Shaping the Future with <br />
+        <span id="typing-text" class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-500"></span>
+        <span class="cursor-blink text-cyan-400">|</span>
+      </h1>
+      <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+        Pioneers in IoT, Artificial Intelligence, Robotics, AR/VR, 3D Printing, and ISO Consultancy—delivering smart digital solutions that scale.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#services" class="px-8 py-3.5 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-full transition shadow-lg shadow-cyan-500/25">
+          Explore Solutions
+        </a>
+        <a href="#impact" class="px-8 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold rounded-full border border-slate-700 transition">
+          View Market Impact
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Pillars (About Section) -->
+  <section id="about" class="py-20 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">About Aspinotech</h2>
+        <p class="text-slate-400">
+          We bridge the gap between emerging research and real-world industry deployment through cutting-edge electronics, software, and consultancy.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-card p-6 rounded-2xl">
+          <i class="fa-solid fa-trophy text-3xl text-cyan-400 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Achievement</h3>
+          <p class="text-slate-400 text-sm">Embracing digital transformation to drive measurable technical success.</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl">
+          <i class="fa-solid fa-lightbulb text-3xl text-indigo-400 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Innovative</h3>
+          <p class="text-slate-400 text-sm">Introducing next-gen IoT and AI solutions to boost operational efficiency.</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl">
+          <i class="fa-solid fa-microchip text-3xl text-cyan-400 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Technology</h3>
+          <p class="text-slate-400 text-sm">Smart automation, 3D prototyping, and modern web ecosystems.</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl">
+          <i class="fa-solid fa-chart-line text-3xl text-indigo-400 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Growth</h3>
+          <p class="text-slate-400 text-sm">Building a skilled workforce and empowering global researchers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section id="services" class="py-20 bg-slate-900/40 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Core Services</h2>
+        <p class="text-slate-400">End-to-end engineering, research, and certification under one roof.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-xl mb-5">
+            <i class="fa-solid fa-wifi"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Internet of Things (IoT)</h3>
+          <p class="text-slate-400 text-sm">Connecting devices, sensors, and cloud dashboards for seamless smart automation.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-xl mb-5">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">AI & Machine Learning</h3>
+          <p class="text-slate-400 text-sm">Predictive analytics and intelligent models that turn raw data into smart business decisions.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-xl mb-5">
+            <i class="fa-solid fa-vr-cardboard"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">AR / VR & 3D Printing</h3>
+          <p class="text-slate-400 text-sm">Immersive virtual experiences and precision 3D-printed hardware prototypes.</p>
+        </div>
+        <!-- Service 4 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-xl mb-5">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Web & App Development</h3>
+          <p class="text-slate-400 text-sm">Custom responsive websites and scalable applications crafted for modern businesses.</p>
+        </div>
+        <!-- Service 5 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-xl mb-5">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">ISO Certification & Consultancy</h3>
+          <p class="text-slate-400 text-sm">Quality standards and technical compliance consulting you can rely on.</p>
+        </div>
+        <!-- Service 6 -->
+        <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-xl mb-5">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Research & Skill Training</h3>
+          <p class="text-slate-400 text-sm">Hands-on workshops and research support empowering students and professionals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Interactive Section: Impact of Emerging Technologies -->
+  <section id="impact" class="py-20 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Impact of Emerging Technologies</h2>
+        <p class="text-slate-400">Select an industry below to explore global market adoption.</p>
+      </div>
+
+      <!-- Interactive Tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10" id="industry-tabs">
+        <button data-industry="education" class="tab-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition">Education</button>
+        <button data-industry="healthcare" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition">Healthcare</button>
+        <button data-industry="agriculture" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition">Agriculture</button>
+        <button data-industry="industry" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition">Heavy Industry</button>
+        <button data-industry="finance" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition">Finance</button>
+      </div>
+
+      <!-- Dynamic Stats Grid (Populated by JS) -->
+      <div id="stats-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- JS injects cards here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Offices Section -->
+  <section id="contact" class="py-20 bg-slate-900/50 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <!-- Left: Info & Offices -->
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Connect With Us</h2>
+        <p class="text-slate-400 mb-6">Have a project, research idea, or consultancy requirement? Reach out to our team.</p>
+        <div class="space-y-3 text-sm text-slate-300 mb-8">
+          <p><i class="fa-solid fa-phone text-cyan-400 mr-3"></i> +91 8240211846 / 8910957088</p>
+          <p><i class="fa-solid fa-envelope text-cyan-400 mr-3"></i> info@aspinotech.com</p>
+        </div>
+        <h3 class="text-lg font-semibold text-white mb-4">Our Offices</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-400">
+          <div class="glass-card p-4 rounded-xl">
+            <strong class="text-cyan-400 block mb-1">Kolkata (HQ)</strong>
+            32, Chowringhee Rd, Om Tower, 7th Floor, Unit 706, Park Street, Kol-700071
+          </div>
+          <div class="glass-card p-4 rounded-xl">
+            <strong class="text-cyan-400 block mb-1">New Delhi</strong>
+            L34 Connaught Place, New Delhi 110001
+          </div>
+          <div class="glass-card p-4 rounded-xl">
+            <strong class="text-cyan-400 block mb-1">Navi Mumbai</strong>
+            Aurum QParc, 18th Floor, Thane-Belapur Rd, Ghansoli, 400710
+          </div>
+          <div class="glass-card p-4 rounded-xl">
+            <strong class="text-cyan-400 block mb-1">Bengaluru</strong>
+            Crescent 4, Prestige Shantiniketan, ITPL Whitefield, 560048
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Contact Form -->
+      <div class="glass-card p-8 rounded-2xl">
+        <form id="contact-form" class="space-y-5">
+          <div>
+            <label class="block text-sm font-medium text-slate-300 mb-1">Full Name</label>
+            <input type="text" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-400 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-300 mb-1">Email Address</label>
+            <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-400 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-300 mb-1">Message</label>
+            <textarea rows="4" required placeholder="Tell us about your project..." class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-400 focus:outline-none text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-xl transition">
+            Send Message
+          </button>
+          <p id="form-status" class="text-sm text-emerald-400 hidden text-center">Message received! (Frontend Demo)</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-900 text-center text-sm text-slate-500">
+    © 2026 Aspinotech Infosolutions. Redesigned for Frontend Showcase.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
