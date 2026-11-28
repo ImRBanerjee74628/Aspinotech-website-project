@@ -104,3 +104,11 @@ document.getElementById("contact-form").addEventListener("submit", (e) => {
   e.target.reset();
 });
 
+
+window.addEventListener("load", () => {
+  const preloader = document.getElementById("preloader");
+  setTimeout(() => {
+    preloader.classList.add("fade-out");
+  }, 1300);
+});
+
